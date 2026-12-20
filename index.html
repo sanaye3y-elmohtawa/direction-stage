@@ -5,13 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>صنايعي المحتوى — direction 01 · the stage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#08080a; --ink:#f4efe7; --dim:#8b8b90; --amber:#ff7a1a; --line:rgba(244,239,231,.13);
-    --serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
+    --serif:'Bodoni Moda','Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
     --sans:'Helvetica Neue',Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
-    --ar:'Geeza Pro','Segoe UI','Noto Naskh Arabic',Tahoma,serif;
-    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+    --ar:'Amiri','Geeza Pro','Segoe UI','Noto Naskh Arabic',Tahoma,serif;
+    --mono:'Courier Prime',ui-monospace,'SF Mono',Menlo,Consolas,monospace;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);overflow-x:clip}
@@ -78,14 +81,14 @@
   .beat h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.4vw,72px);line-height:1.05;letter-spacing:-.02em;margin:0}
   .beat .sub{margin:32px 0 0;max-width:29em;color:#d2ccc3;font-size:clamp(13.5px,1.45vw,17px);line-height:1.66}
   .beat .sub p{margin:0 0 13px}
-  .beat .frame{position:absolute;right:7vw;top:52%;translate:0 -50%;width:min(28vw,350px);aspect-ratio:3/4;
+  .beat .frame{position:absolute;right:4vw;top:52%;translate:0 -50%;width:min(22vw,290px);aspect-ratio:3/4;
     border:1px solid var(--line);overflow:hidden;z-index:5}
   .beat .frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06);opacity:.95}
   .beat .frame:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,0) 45%,rgba(8,8,10,.8))}
   .wl{display:inline-block;will-change:transform,opacity;white-space:pre-wrap}
 
   /* method */
-  #method .inner{padding:18vh 7vw 20vh}
+  #method .inner{padding:17vh 7vw 24vh;justify-content:flex-start}
   .method-head{max-width:25em}
   .method-head .pre{margin:0;font-family:var(--serif);font-size:clamp(17px,2.1vw,25px);color:var(--dim);line-height:1.55}
   .method-q{margin:40px 0 0;font-size:clamp(14px,1.5vw,18px);color:#d2ccc3}
@@ -99,10 +102,10 @@
   .method-out p.last{color:var(--ink)}
 
   /* work */
-  #work .head{padding:20vh 7vw 6vh;max-width:34em}
+  #work .head{padding:22vh 7vw 6vh;max-width:34em}
   #work .head p{margin:0 0 10px;font-family:var(--serif);font-size:clamp(18px,2.3vw,31px);line-height:1.32;color:var(--dim)}
   #work .head p.last{color:var(--ink)}
-  .case{position:relative;padding:13vh 7vw;border-top:1px solid var(--line)}
+  .case{position:relative;padding:17vh 7vw 15vh;border-top:1px solid var(--line)}
   .case-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(24px,4vw,66px);align-items:start}
   .case-l{position:sticky;top:14vh}
   .case-no{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;color:var(--amber)}
@@ -153,6 +156,38 @@
   .end-mark{font-family:var(--ar);direction:rtl;font-size:clamp(26px,4.6vw,60px);margin:13vh 0 0;line-height:1}
   .end-meta{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin:16px 0 0}
 
+
+  /* ---------- stage furniture ---------- */
+  #stage{position:fixed;inset:0;z-index:2;pointer-events:none}
+  .valance{position:absolute;left:0;right:0;top:0;height:8vh;background:repeating-linear-gradient(90deg,#1d0f0e 0 16px,#2a1513 16px 32px,#170c0b 32px 48px);box-shadow:0 16px 34px rgba(0,0,0,.7);border-bottom:2px solid #7a5416}
+  .valance:after{content:'';position:absolute;left:0;right:0;bottom:-13px;height:14px;background:radial-gradient(circle at 12px -5px,transparent 11px,#1d0f0e 12px) repeat-x;background-size:24px 14px}
+  .leg{position:absolute;top:0;bottom:0;width:6vw;max-width:110px;background:repeating-linear-gradient(90deg,#1d0f0e 0 9px,#2a1513 9px 20px,#170c0b 20px 28px);box-shadow:0 0 46px rgba(0,0,0,.75)}
+  .leg.l{left:0;border-right:1px solid rgba(201,162,39,.32)}
+  .leg.r{right:0;border-left:1px solid rgba(201,162,39,.32)}
+  .floor{position:absolute;left:0;right:0;bottom:0;height:13vh;background:linear-gradient(180deg,#0e0b0a,#040404);border-top:1px solid rgba(201,162,39,.34)}
+  .floor:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(244,239,231,.055) 0 1px,transparent 1px 9%),repeating-linear-gradient(180deg,rgba(244,239,231,.045) 0 1px,transparent 1px 34%)}
+  .pool{position:absolute;left:50%;bottom:1vh;width:64vw;height:13vh;transform:translateX(-50%);background:radial-gradient(50% 50% at 50% 50%,rgba(255,214,150,.20),transparent 72%);filter:blur(7px)}
+  .beam{position:absolute;top:-8vh;width:30vw;height:118vh;background:linear-gradient(180deg,rgba(255,214,150,.14),transparent 70%);clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);transform-origin:50% 0;mix-blend-mode:screen;opacity:.8;will-change:transform}
+  .beam.a{left:4vw} .beam.b{right:4vw}
+  #curtain{position:fixed;inset:0;z-index:26;pointer-events:none;overflow:hidden}
+  #curtain i{position:absolute;top:0;bottom:0;width:52%;background:repeating-linear-gradient(90deg,#2b1210 0 13px,#3d1c17 13px 28px,#210d0c 28px 42px);transition:transform .62s cubic-bezier(.75,0,.25,1);box-shadow:0 0 60px rgba(0,0,0,.6) inset}
+  #curtain i.l{left:0;transform:translateX(-101%)}
+  #curtain i.r{right:0;transform:translateX(101%)}
+  #curtain.on i.l{transform:translateX(0)} #curtain.on i.r{transform:translateX(0)}
+  #curtain .act{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:clamp(16px,2.6vw,36px);letter-spacing:.42em;color:#e9d9b4;opacity:0;transition:opacity .22s;text-transform:uppercase}
+  #curtain.on .act{opacity:1}
+  .act-head{display:flex;align-items:baseline;gap:14px;font-family:var(--mono);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:#c9a227;margin:0 0 24px;border-bottom:1px solid rgba(201,162,39,.26);padding-bottom:9px;position:relative;z-index:7}
+  .act-head .nm{font-family:var(--serif);font-size:clamp(12px,1.5vw,19px);letter-spacing:.05em;color:#efe7db;text-transform:none}
+  .act-head .sp{margin-left:auto;opacity:.65}
+  .stack{position:relative;min-height:56vh;margin:0 0 2vh;width:min(100%,880px);flex:1 1 auto}
+  .stack .line{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);opacity:0;will-change:transform,opacity}
+  .stack .line h2{font-family:var(--serif);font-size:clamp(28px,4.9vw,68px);line-height:1.04;letter-spacing:-.02em;margin:0;max-width:15em}
+  .closing{position:absolute;left:7vw;top:56%;max-width:30em;opacity:0;will-change:transform,opacity;z-index:7}
+  .closing p{margin:0 0 10px;font-size:clamp(13px,1.35vw,16px);line-height:1.65;color:#d2ccc3}
+  .closing p:first-child{color:#efe7db}
+  .collage figure{position:relative}
+  .collage figure:before{content:'';position:absolute;left:50%;bottom:100%;width:1px;height:64px;background:linear-gradient(180deg,transparent,rgba(201,162,39,.55));z-index:2}
+
   @media (max-width:900px){
     .inner{padding:14vh 7vw 12vh}
     .case-grid{grid-template-columns:1fr}
@@ -181,6 +216,8 @@
 </header>
 <div id="rail"><i id="rail-fill"></i></div>
 <div id="dots"></div>
+<div id="stage"><div class="beam a"></div><div class="beam b"></div><div class="pool"></div><div class="floor"></div><div class="leg l"></div><div class="leg r"></div><div class="valance"></div></div>
+<div id="curtain"><i class="l"></i><i class="r"></i><span class="act" id="act-label">act i</span></div>
 <main id="app"></main>
 <script id="data" type="application/json">{
  "hero": {
@@ -196,7 +233,7 @@
   },
   {
    "big": "I started in sales.",
-   "small": "Before I learned how to build content, I learned how people make decisions.\nThen, in 2023, I moved fully into content marketing — bringing that sales mindset with me.\nSince then, I've worked across 40+ brands, helping businesses turn ideas into content, campaigns, and communication systems that people actually respond to."
+   "small": "Before I learned how to build content, I learned how people make decisions.\nSince then, I've worked across 40+ brands, helping businesses turn ideas into content, campaigns, and communication systems that people actually respond to."
   }
  ],
  "steps": {
@@ -853,7 +890,7 @@
   hero.innerHTML='<div class="inner">'+
     '<div class="band">'+bandTiles+'</div>'+
     '<div class="floorline"></div>'+
-    '<p class="kicker p">direction 01 — the stage</p>'+
+    '<div class="act-head p"><span>act i</span><span class="nm">opening</span><span class="sp">program 01 · ticket 001</span></div>'+
     '<h1 class="mark-big"><span>صنايعي</span> <span>المحتوى</span></h1>'+
     '<p class="hero-name p">'+esc(D.hero.name)+'</p>'+
     '<p class="hero-role p">'+esc(D.hero.role)+'</p>'+
@@ -862,23 +899,28 @@
   app.appendChild(hero);
   cast(hero.querySelector('.inner'),['writer','director','client','camera']);
 
-  /* ---------------- INTRO ---------------- */
-  D.intro.forEach(function(b,i){
-    var s=document.createElement('section'); s.className='scene beat';
-    var subs=(b.small||'').split('\n').map(function(t){return '<p class="wl">'+esc(t)+'</p>';}).join('');
-    s.innerHTML='<div class="pin">'+
-      '<div class="floorline"></div>'+
-      '<div class="txt"><p class="kicker p">'+String(i+1).padStart(2,'0')+' — why I do this</p>'+
-      '<h2>'+words(b.big)+'</h2><div class="sub">'+subs+'</div></div>'+
-      (i===1?'<figure class="frame p"><img loading="lazy" src="'+D.photos[0]+'" alt="Mustafa Mahmoud"></figure>':'')+
-      '</div>';
-    app.appendChild(s);
-    if(i===1) cast(s.querySelector('.pin'),['camera','writer']);
-  });
+  /* ---------------- INTRO (act ii: headline stack) ---------------- */
+  var introSec=document.createElement('section'); introSec.className='scene beat'; introSec.id='intro';
+  var lineA=D.intro[0].big, lineB=D.intro[0].small, lineC=D.intro[1].big;
+  var closeLines=(D.intro[1].small||'').split('\n');
+  introSec.innerHTML='<div class="pin">'+
+    '<div class="floorline"></div>'+
+    '<div style="position:absolute;left:7vw;right:7vw;top:13vh;z-index:7"><div class="act-head"><span>act ii</span><span class="nm">the why</span><span class="sp">program 02</span></div></div>'+
+    '<div class="stack" id="stack">'+
+      '<div class="line"><h2>'+esc(lineA)+'</h2></div>'+
+      '<div class="line"><h2>'+esc(lineB)+'</h2></div>'+
+      '<div class="line"><h2>'+esc(lineC)+'</h2></div>'+
+    '</div>'+
+    '<div class="closing" id="closing">'+closeLines.map(function(t){return '<p>'+esc(t)+'</p>';}).join('')+'</div>'+
+    '<figure class="frame p"><img loading="lazy" src="'+D.photos[0]+'" alt="Mustafa Mahmoud"></figure>'+
+    '</div>';
+  app.appendChild(introSec);
+  cast(introSec.querySelector('.pin'),['camera','writer']);
 
   /* ---------------- METHOD ---------------- */
   var m=document.createElement('section'); m.className='scene'; m.id='method';
   m.innerHTML='<div class="inner"><div class="floorline"></div>'+
+    '<div class="act-head p"><span>act iii</span><span class="nm">the method</span><span class="sp">program 03</span></div>'+
     '<div class="method-head">'+
       '<p class="kicker p">the method</p>'+
       '<p class="pre">'+D.steps.pre.map(function(t){return '<span class="wl">'+esc(t)+'</span>';}).join('<br>')+'</p>'+
@@ -896,7 +938,7 @@
 
   /* ---------------- WORK ---------------- */
   var w=document.createElement('section'); w.className='scene'; w.id='work';
-  w.innerHTML='<div class="head">'+D.workIntro.map(function(t,i){
+  w.innerHTML='<div class="head"><div class="act-head p"><span>act iv</span><span class="nm">the work</span><span class="sp">program 04</span></div>'+D.workIntro.map(function(t,i){
     return '<p class="wl'+(i===D.workIntro.length-1?' last':'')+'">'+esc(t)+'</p>';
   }).join('')+'</div>';
   app.appendChild(w);
@@ -929,7 +971,7 @@
 
   /* ---------------- CAPS ---------------- */
   var caps=document.createElement('section'); caps.className='scene'; caps.id='caps';
-  caps.innerHTML='<div class="inner"><div class="floorline"></div><p class="kicker p">capabilities</p>'+
+  caps.innerHTML='<div class="inner"><div class="floorline"></div><div class="act-head p"><span>act v</span><span class="nm">what I bring</span><span class="sp">program 05</span></div><p class="kicker p">capabilities</p>'+
     '<h2 class="brands-title p">'+esc(D.capsTitle)+'</h2>'+
     '<div class="caps-wrap">'+D.caps.map(function(c,i){
       return '<div class="cap p"><b>'+String(i+1).padStart(2,'0')+'</b><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p></div>';
@@ -939,7 +981,7 @@
 
   /* ---------------- BRANDS ---------------- */
   var br=document.createElement('section'); br.className='scene'; br.id='brands';
-  br.innerHTML='<div class="inner"><p class="kicker p">selected clients</p>'+
+  br.innerHTML='<div class="inner"><div class="act-head p"><span>act vi</span><span class="nm">the clients</span><span class="sp">program 06</span></div><p class="kicker p">selected clients</p>'+
     '<h2 class="brands-title p">'+esc(D.brandsTitle)+'</h2>'+
     '<div class="brands-sub">'+D.brandsSub.map(function(t){return '<span class="wl">'+esc(t)+'</span><br>';}).join('')+'</div>'+
     '<div class="wall">'+D.brands.map(function(b){
@@ -950,6 +992,7 @@
   /* ---------------- CONTACT ---------------- */
   var ct=document.createElement('section'); ct.className='scene'; ct.id='contact';
   ct.innerHTML='<div class="inner"><div class="floorline"></div>'+
+    '<div class="act-head p"><span>act vii</span><span class="nm">curtain call</span><span class="sp">program 07</span></div>'+
     '<h2 class="big-line">'+words(D.contact.line)+'</h2>'+
     '<div class="contact-grid">'+
       '<a class="p" href="mailto:'+D.contact.email+'"><span>email</span>'+esc(D.contact.email)+'</a>'+
@@ -1032,6 +1075,37 @@
   }
   function sceneOf(el){ return el.closest('.beat')||el.closest('.scene')||el; }
 
+  /* act ii headline stack */
+  var stackEl=document.getElementById('stack'), stackLines=[].slice.call(document.querySelectorAll('#stack .line')), closingEl=document.getElementById('closing');
+  function seg(p,a,b){return clamp((p-a)/(b-a),0,1);}
+  function updateStack(){
+    if(!stackLines.length) return;
+    var sp=progOf(introSec);
+    var wins=[[0,.34],[.30,.64],[.60,.90]];
+    stackLines.forEach(function(el,i){
+      var w=wins[i], t=seg(sp,w[0],w[1]);
+      var enter=ease(clamp(t/0.42,0,1)), exit=ease(clamp((t-0.62)/0.38,0,1));
+      el.style.opacity=(enter*(1-exit)).toFixed(3);
+      el.style.transform='translateY('+((-50+(1-enter)*9-exit*13)).toFixed(1)+'%)';
+      el.style.filter='blur('+((1-enter)*7+exit*5).toFixed(2)+'px)';
+    });
+    var ct=seg(sp,.88,1);
+    if(closingEl){ closingEl.style.opacity=ease(ct).toFixed(3); closingEl.style.transform='translateY('+((1-ease(ct))*26).toFixed(1)+'px)'; }
+  }
+
+  /* curtain between acts */
+  var curtain=document.getElementById('curtain'), actLabel=document.getElementById('act-label');
+  var ROMAN=['I','II','III','IV','V','VI','VII'];
+  var lastFlash=-9999;
+  function flashCurtain(i){
+    var now=performance.now();
+    if(now-lastFlash<1100) return;
+    lastFlash=now;
+    actLabel.textContent='act '+ROMAN[i];
+    curtain.classList.add('on');
+    setTimeout(function(){curtain.classList.remove('on');},420);
+  }
+
   var figs=[];
   function collectFigs(){
     figs=[].slice.call(document.querySelectorAll('.cast .fig')).map(function(svg){
@@ -1091,7 +1165,7 @@
       if(r.bottom<-280||r.top>innerHeight+280) continue;
       var hostScene=host.closest('.beat')||host.closest('.scene');
       var pr=host.closest('#hero')?ease(heroT):progOf(hostScene);
-      var idx=q%4, base=[2,74,50,24][idx], dir=idx%2?-1:1;
+      var idx=q%4, base=[80,64,90,72][idx], dir=idx%2?-1:1;
       var x=base+(pr-0.5)*16*dir;
       F.svg.style.left=x.toFixed(2)+'%';
       var ph=t*(6.2+idx*.25)+idx*1.9;
@@ -1108,11 +1182,14 @@
       if(rr.top<=innerHeight*.45) si=sceneIndexFor(scenes[s]);
     }
     if(si!==curScene){
+      var prev=curScene;
       curScene=si;
       secNo.textContent=String(si+1).padStart(2,'0');
       secName.textContent=secNames[si];
       dotEls.forEach(function(d,i){d.classList.toggle('on',i===si);});
+      if(prev>=0 && !reduce) flashCurtain(si);
     }
+    updateStack();
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
