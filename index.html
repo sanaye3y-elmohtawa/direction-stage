@@ -1174,7 +1174,7 @@
 
     for(var h=0;h<actHeads.length;h++){
       var ah=actHeads[h], ap=progOf(sceneOf(ah));
-      var af=clamp((ap-0.15)/0.17,0,1);
+      var af=ah.closest('#hero')?0:clamp((ap-0.15)/0.17,0,1);
       ah.style.opacity=(1-af).toFixed(3);
       ah.style.transform='translateY('+(-af*20).toFixed(1)+'px)';
       ah.style.pointerEvents='none';
