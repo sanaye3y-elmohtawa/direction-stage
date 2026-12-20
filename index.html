@@ -884,7 +884,7 @@
   D.cases.forEach(function(c){ (c.drift_imgs||[]).slice(0,2).forEach(function(u){ if(heroPics.length<12) heroPics.push(u); }); });
   var bandTiles=heroPics.map(function(u,i){
     var col=i%4, row=Math.floor(i/4);
-    var left=[3,26,58,80][col]+((i*7)%5), top=[8,34,62][row%3]+((i*11)%7);
+    var left=[48,80,62][col]+((i*7)%4), top=[6,30,64][row%3]+((i*11)%5);
     return '<i style="left:'+left+'%;top:'+top+'%"><img loading="lazy" src="'+u+'" alt=""></i>';
   }).join('');
   hero.innerHTML='<div class="inner">'+
